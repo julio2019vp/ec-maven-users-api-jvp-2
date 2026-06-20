@@ -1,20 +1,20 @@
 name: CI/CD → Azure Container Instances
 
 on:
-#  push:
-#    branches: [ main ]
-#  pull_request:
-#    branches: [ main ]
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
   workflow_dispatch:
 
 env:
   IMAGE_NAME:      mi-aplicacion-java
   IMAGE_TAG:       latest
   DOCKERFILE_PATH: Dockerfile
-  ACR_REGISTRY:    cregatceastus01.azurecr.io
+  ACR_REGISTRY:    crearjavp01.azurecr.io
   APP_NAME:        myapp
-  ACI_NAME:        aci-myapp
-  RESOURCE_GROUP:  mod3lab2
+  ACI_NAME:        crearjavp01
+  RESOURCE_GROUP:  curso
   LOCATION:        eastus
   CONTAINER_PORT:  "8080"
 
@@ -195,7 +195,7 @@ jobs:
 # az ad sp create-for-rbac \
 #   --name "sp-github-actions-aci" \
 #   --role Contributor \
-#   --scopes /subscriptions/<TU_SUBSCRIPTION_ID>
+#   --scopes /subscriptions/92b73160-ef7c-49be-afaf-a663f43301fa
 
 
 
