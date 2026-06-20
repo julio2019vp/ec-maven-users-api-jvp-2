@@ -11,9 +11,9 @@ env:
   IMAGE_NAME:      mi-aplicacion-java
   IMAGE_TAG:       latest
   DOCKERFILE_PATH: Dockerfile
-  ACR_REGISTRY:    cregatceastus01.azurecr.io
-  APP_NAME:        myapp
-  RESOURCE_GROUP:  mod3lab2
+  ACR_REGISTRY:    crearjavp01.azurecr.io
+  APP_NAME:        myapp-jvp
+  RESOURCE_GROUP:  curso
   CLUSTER_NAME:    aks-lab
   CONTAINER_PORT:  "8080"
 
