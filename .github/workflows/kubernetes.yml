@@ -162,7 +162,7 @@ jobs:
         if: always()
         run: az logout
 
-
+# 
 # # 1. Crear el clúster AKS en el RG existente
 # az aks create \
 #   --resource-group mod3lab2 \
